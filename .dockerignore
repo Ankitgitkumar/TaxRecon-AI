@@ -1,0 +1,15 @@
+# Build context for deploy/Dockerfile (repo root)
+.git/
+.github/
+.playwright-mcp/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+backend/venv/
+backend/.env
+backend/uploads/
+backend/tests/
+frontend/node_modules/
+frontend/dist/
+**/*.db
+**/*.log

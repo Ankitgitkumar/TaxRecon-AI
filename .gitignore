@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+.pytest_cache/
+uploads/
+*.log
+*.db
+.playwright-mcp/

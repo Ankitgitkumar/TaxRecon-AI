@@ -1,0 +1,156 @@
+{
+  "data": {
+    "gstin": "20AAFCD1234K1Z5",
+    "rtnprd": "112026",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "20ABCFS1234D1Z0",
+          "trdnm": "Sharma Traders",
+          "inv": [
+            {
+              "inum": "INV-101",
+              "dt": "03-11-2026",
+              "val": 11800.0,
+              "txval": 10000.0,
+              "igst": 0.0,
+              "cgst": 900.0,
+              "sgst": 900.0,
+              "rt": 18
+            },
+            {
+              "inum": "INV/102",
+              "dt": "12-11-2026",
+              "val": 11800.0,
+              "txval": 10000.0,
+              "igst": 0.0,
+              "cgst": 900.0,
+              "sgst": 900.0,
+              "rt": 18
+            },
+            {
+              "inum": "INV-108",
+              "dt": "28-11-2026",
+              "val": 7080.0,
+              "txval": 6000.0,
+              "igst": 0.0,
+              "cgst": 540.0,
+              "sgst": 540.0,
+              "rt": 18
+            }
+          ]
+        },
+        {
+          "ctin": "20AACCK5678E1ZQ",
+          "trdnm": "Kumar Components",
+          "inv": [
+            {
+              "inum": "KC/2026/045",
+              "dt": "05-11-2026",
+              "val": 3540.0,
+              "txval": 3000.0,
+              "igst": 0.0,
+              "cgst": 270.0,
+              "sgst": 270.0,
+              "rt": 18
+            },
+            {
+              "inum": "KC/2026/051",
+              "dt": "18-11-2026",
+              "val": 7080.0,
+              "txval": 6000.0,
+              "igst": 0.0,
+              "cgst": 540.0,
+              "sgst": 540.0,
+              "rt": 18
+            }
+          ]
+        },
+        {
+          "ctin": "24AADFP9012F1ZK",
+          "trdnm": "Patel Plastics",
+          "inv": [
+            {
+              "inum": "PP-7781",
+              "dt": "08-11-2026",
+              "val": 14160.0,
+              "txval": 12000.0,
+              "igst": 2160.0,
+              "cgst": 0.0,
+              "sgst": 0.0,
+              "rt": 18
+            },
+            {
+              "inum": "PP-7790",
+              "dt": "20-11-2026",
+              "val": 14160.0,
+              "txval": 12000.0,
+              "igst": 2160.0,
+              "cgst": 0.0,
+              "sgst": 0.0,
+              "rt": 18
+            }
+          ]
+        },
+        {
+          "ctin": "36AAECR3456G1ZC",
+          "trdnm": "Reddy Wires Ltd",
+          "inv": [
+            {
+              "inum": "RW-0932",
+              "dt": "10-11-2026",
+              "val": 15930.0,
+              "txval": 13500.0,
+              "igst": 2430.0,
+              "cgst": 0.0,
+              "sgst": 0.0,
+              "rt": 18
+            },
+            {
+              "inum": "RW-0951",
+              "dt": "22-11-2026",
+              "val": 2360.0,
+              "txval": 2000.0,
+              "igst": 360.0,
+              "cgst": 0.0,
+              "sgst": 0.0,
+              "rt": 18
+            }
+          ]
+        },
+        {
+          "ctin": "10AAHFS2468J1Z7",
+          "trdnm": "Singh Hardware",
+          "inv": [
+            {
+              "inum": "SH-5520",
+              "dt": "15-11-2026",
+              "val": 9440.0,
+              "txval": 8000.0,
+              "igst": 1440.0,
+              "cgst": 0.0,
+              "sgst": 0.0,
+              "rt": 18
+            }
+          ]
+        },
+        {
+          "ctin": "19AAGFB7890H1Z0",
+          "trdnm": "Bose Packaging",
+          "inv": [
+            {
+              "inum": "BP-3315",
+              "dt": "27-11-2026",
+              "val": 6720.0,
+              "txval": 6000.0,
+              "igst": 720.0,
+              "cgst": 0.0,
+              "sgst": 0.0,
+              "rt": 12
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

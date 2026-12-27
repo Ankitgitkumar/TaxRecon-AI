@@ -1,0 +1,74 @@
+[
+  {
+    "invoice_no": "INV-101",
+    "supplier_gstin": "20ABCFS1234D1Z0",
+    "expected_status": "MATCHED",
+    "note": "Clean intra-state invoice."
+  },
+  {
+    "invoice_no": "KC/2026/045",
+    "supplier_gstin": "20AACCK5678E1ZQ",
+    "expected_status": "MATCHED",
+    "note": "Clean intra-state invoice with slashes in the number."
+  },
+  {
+    "invoice_no": "PP-7781",
+    "supplier_gstin": "24AADFP9012F1ZK",
+    "expected_status": "MATCHED",
+    "note": "Clean inter-state invoice."
+  },
+  {
+    "invoice_no": "RW-0932",
+    "supplier_gstin": "36AAECR3456G1ZC",
+    "expected_status": "MATCHED",
+    "note": "Clean inter-state invoice."
+  },
+  {
+    "invoice_no": "INV-102",
+    "supplier_gstin": "20ABCFS1234D1Z0",
+    "expected_status": "MATCHED",
+    "note": "2B shows the number as INV/102; normalisation matches it."
+  },
+  {
+    "invoice_no": "BP-3301",
+    "supplier_gstin": "19AAGFB7890H1Z0",
+    "expected_status": "MISSING_IN_2B",
+    "note": "Supplier has not reported this invoice in GSTR-1."
+  },
+  {
+    "invoice_no": "SH-5520",
+    "supplier_gstin": "10AAHFS2468J1Z7",
+    "expected_status": "AMOUNT_MISMATCH",
+    "note": "Supplier reported taxable value 8000 instead of 9000."
+  },
+  {
+    "invoice_no": "KC/2026/051",
+    "supplier_gstin": "20AACCK5678E1ZQ",
+    "expected_status": "INVALID_GSTIN",
+    "note": "Invoice prints a GSTIN with a typo (7th character changed to X)."
+  },
+  {
+    "invoice_no": "PP-7790",
+    "supplier_gstin": "24AADFP9012F1ZK",
+    "expected_status": "TAX_CALCULATION_ERROR",
+    "note": "Invoice prints IGST 2100 instead of 2160."
+  },
+  {
+    "invoice_no": "RW-0951",
+    "supplier_gstin": "36AAECR3456G1ZC",
+    "expected_status": "WRONG_TAX_TYPE",
+    "note": "Inter-state supply billed with CGST + SGST instead of IGST."
+  },
+  {
+    "invoice_no": "INV-108",
+    "supplier_gstin": "20ABCFS1234D1Z0",
+    "expected_status": "DATE_MISMATCH",
+    "note": "2B shows the invoice date as 28-11-2026."
+  },
+  {
+    "invoice_no": "BP-3315",
+    "supplier_gstin": "19AAGFB7890H1Z0",
+    "expected_status": "MISSING_IN_BOOKS",
+    "note": "Invoice is in GSTR-2B but not in our books."
+  }
+]

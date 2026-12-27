@@ -1,0 +1,24 @@
+# Render Blueprint: one free web service running the whole app (UI + API) from deploy/Dockerfile.
+# Database: a free Neon Postgres (pgvector included). Paste its connection string as DATABASE_URL.
+services:
+  - type: web
+    name: gst-recon-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL        # Neon connection string, e.g. postgresql://user:pass@ep-...neon.tech/neondb?sslmode=require
+        sync: false
+      - key: GROQ_API_KEY        # free key from https://console.groq.com/keys
+        sync: false
+      - key: LLM_PROVIDER
+        value: groq
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: EMBEDDING_PROVIDER
+        value: hash
+      - key: CHECKPOINTER
+        value: postgres
